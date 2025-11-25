@@ -9,6 +9,17 @@
         public ConsoleColor TextColor;
         public ConsoleColor BackColor;
 
+        public GameObject(int col, int row, int rowSpeed, string text, ConsoleColor textColor, ConsoleColor backColor)
+        {
+            Col = col;
+            Row = row;
+            RowSpeed = rowSpeed;
+            Text = text;
+            TextColor = textColor;
+            BackColor = backColor;
+        }
+
+
         public void WriteAndUpdate()
         {
             Write();
@@ -17,10 +28,8 @@
 
         public void Write()
         {
-            if (Row > 0)
-            {
-                MyConsole.Write(Text, Col, Row, TextColor, BackColor);
-            }
+            if (Row <= 0) return;
+            MyConsole.Write(Text, Col, Row, TextColor, BackColor);
         }
 
         public void Update()

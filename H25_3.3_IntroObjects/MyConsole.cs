@@ -60,7 +60,7 @@
             Console.BackgroundColor = backColor;
             Console.ForegroundColor = foreColor;
             Console.SetCursorPosition(col, row);
-            Console.WriteLine(text);
+            Console.Write(text);
             Console.BackgroundColor = originalBackgroundColor;
             Console.ForegroundColor = originalForegroundColor;
         }
